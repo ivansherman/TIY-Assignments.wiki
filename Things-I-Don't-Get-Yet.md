@@ -1,0 +1,1 @@
+I have yet to encounter something I have not seen before. However, I am not saying I am a master of everything we touched on today. I would love to spend tons of time on hash, arrays and learning tons of more methods.
