@@ -7,3 +7,7 @@ NOW, once we get to Ruby itself, this is what I really want to concentrate on. U
 DAY 2
 
 I am having a hard time extrapolating what I have in my head for the integer_to_word method into code. I found the logic around it. I feel that I lack the code knowledge to write out a whole method which would spell out a integer into an english word perfectly.
+
+Day 11
+
+I keep running into a quotation mark issue which is appearing everywhere for me. even though o open and close quotation marks, the closing marks are not being registered in the code and is leaving everything passed it as "yellow code" (unclosed quotation marks).
