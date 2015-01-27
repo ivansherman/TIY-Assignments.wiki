@@ -1,0 +1,3 @@
+Today, the approach to start the assignment was not that complicated. I made sure all the files were organized correctly and the folders were in the right place first. By doing these steps first, the initial approach and commits for the whole assignments are way easier.
+
+On the code part, I feel like I am still struggling a bit with the approach to SQL "Select" commands and how to start, at the very first step, to define methods in order to find the right city, state, or team looked for. However, once on the right path, started, I can fix typos and the defining organization here and there to get what I want out of the file.
